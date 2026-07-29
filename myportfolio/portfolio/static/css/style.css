@@ -1,0 +1,72 @@
+.hero {
+  display: flex;              /* active le mode flexbox */
+  justify-content: center;    /* centre horizontalement */
+  align-items: center;        /* centre verticalement */
+  min-height: 100vh;          /* occupe toute la hauteur */
+  gap: 0.5rem;                  /* espace entre texte et image */
+  padding: 0.3%;              /* marge intérieure globale */
+}
+
+.text-side {
+  flex: 1;                    /* prend la moitié gauche */
+  max-width: 500px;           /* limite la largeur du texte */ 
+  padding-left: 10rem;         /* espace à gauche */
+  font: montserrat;
+}
+
+.image-side {
+  flex: 1;                    /* prend la moitié droite */
+  display: flex;
+  justify-content: center;    /* centre l’image dans sa colonne */
+}
+
+.profile-img {
+  width: 100%; /* occupe toute la largeur disponible */ 
+  max-width: 300px; /* limite la taille sur grands écrans */ 
+  height: auto; /* garde les proportions */ 
+  border-radius: 50%; /* assure la forme circulaire */ 
+  object-fit: cover; /* évite les déformations */ 
+  
+}
+
+.social-icons {
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  color: #00ffff;
+  font-size: 2rem;       /* taille augmentée */
+  margin-right: 1.5rem;  /* espace entre les icônes */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: scale(1.2); /* effet zoom au survol */
+}
+
+
+/* 📱 Responsive : mobile et tablette */
+ @media (max-width: 768px) { 
+    .hero { 
+        flex-direction: column; /* empile le texte et l’image */ 
+        text-align: center; /* centre le texte */ 
+        padding: 2rem 1rem; 
+    } 
+        
+    .text-side { 
+        padding: 0; /* enlève la marge gauche */ 
+        max-width: 100%; /* occupe toute la largeur */ 
+    }
+    
+    .image-side { 
+        margin-top: 2rem; /* espace entre texte et image */ 
+    } 
+    
+    .profile-img { 
+        max-width: 200px; /* réduit la taille */ 
+        margin: 0 auto; /* centre l’image */ 
+        display: block;
+    }
+
+}

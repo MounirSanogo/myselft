@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Sanogo Mounir Souleymane{% endblock %}
+
+{% block content %}
+<section class="hero flex flex-col md:flex-row items-center justify-center min-h-screen px-6">
+  <div class="text-side md:w-3/5">
+    <h2 class="text-xl-400 text-2xl mb-2">Salut, Je suis</h2>
+    <h1 class="text-4xl md:text-6xl lg:text-6 xl font-bold mb-4 text-white whitespace-nowrap"
+        style="text-shadow: 0 0 10px #06b6d4, 0 0 20px #06b6d4, 0 0 40px #06b6d4;">
+      Sanogo Mounir
+    </h1>
+
+    <h3 class="text-xl mb-4">
+      <b >Développeur Full-stack.</b> Passionné par le développement logiciel, je transforme vos défis business en solutions numériques innovantes et percutantes.
+    </h3>
+    
+    <div class="social-icons flex space-x-4 mt-6">
+      <a href="https://github.com/MounirSanogo" 
+        class="bg-gray-800 hover:bg-cyan-500 text-white p-3 rounded-full transition duration-300">
+        <i class="fa-brands fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/mounir-souleymane-sanogo-a43514324" 
+        class="bg-gray-800 hover:bg-cyan-500 text-white p-3 rounded-full transition duration-300">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="mailto:mounirsanogo41@gmail.com" 
+        class="bg-gray-800 hover:bg-cyan-500 text-white p-3 rounded-full transition duration-300">
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <div class="image-side md:w-2/5 flex justify-center mt-8 md:mt-0">
+    <img src="{% static 'img/profile.jpg' %}" alt="Mounir" class="rounded-full shadow-lg max-w-xs border-4 border-cyan-400">
+  </div>
+</section>
+{% endblock %}

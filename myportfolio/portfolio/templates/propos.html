@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Portfolio Mounir{% endblock %}
+
+{% block content %}
+<section class="flex flex-col items-center text-center px-6 mt-24 space-y-12">
+
+  <!-- Image -->
+  <div class="flex justify-center">
+    <img src="{% static 'img/profile.jpg' %}" alt="Mounir"
+         class="rounded-full shadow-lg max-w-xs border-4 border-cyan-400">
+  </div>
+
+  <div class="max-w-3xl space-y-4">
+
+    <h1 class="text-3xl text-cyan-400 font-bold mb-2">Sanogo Mounir</h1>
+
+    <p class="text-justify leading-relaxed max-w-3xl mx-auto">
+      Je travaille comme développeur full-stack. J'ai évolué au fil du temps à travers des projets académiques, 
+      personnels et collaboratifs . <br>
+      Mon intérêt pour la technologie et la programmation est né d’une réflexion sur l’évolution constante du monde numérique.
+      Constatant que le digital est désormais au cœur de tous les secteurs, j’ai naturellement choisi de m’orienter vers une 
+      licence en génie logiciel.
+      Cette formation m’a ensuite conduit à me spécialiser en développement Web et Mobile, un domaine dans lequel je conçois 
+      des solutions modernes, 
+      utiles et centrées sur l’utilisateur.
+    </p>
+    <p class="text-justify leading-relaxed max-w-3xl mx-auto">
+      Je m'engage à développer et à améliorer constamment mes compétences, en cherchant à m'adapter aux nouvelles avancées 
+      technologiques et à me surpasser sur le plan professionnel et personnel.<br>
+      D'une nature ouverte, j'accorde une grande importance à la communication et au partage de connaissances.
+    </p>
+  </div>
+
+  <div class="max-w-3xl space-y-2">
+    <h2 class="text-2xl font-bold">Mon expérience</h2>
+    <p class="text-justify leading-relaxed max-w-3xl mx-auto">
+    J'ai une expérience en développement et en mise en échelle d'application Web à partir de <span class="text-cyan-400 font-semibold">maquettes Figma</span>,
+    acquise au sein d'un cabinet de formation et de suivi-conseil. Pour cela, j'utilise des technologies front-end telles que
+    <span class="text-cyan-400 font-semibold">Angular</span> et d'autres bibliothèques et frameworks pour la mise en forme et l'optimisation des interfaces. 
+    Aussi, j'utilise 
+    <span class="text-cyan-400 font-semibold">Django</span>, 
+    <span class="text-cyan-400 font-semibold">PostgreSQL</span> 
+    et <span class="text-cyan-400 font-semibold">API REST</span> pour le back-end.
+    </p>
+
+  </div>
+
+  <div class="max-w-3xl space-y-2">
+    <h2 class="text-2xl font-bold">Ma formation</h2>
+    <p class="text-justify leading-relaxed max-w-3xl mx-auto">
+      J'ai obtenu <span class="text-cyan-400 font-semibold">une licence</span> en génie logiciel option développement Web & Mobile à l'Université Virtuelle du Burkina Faso (UVBF),
+      ce qui m'a permis d'acquérir de solide base en développement. Je complète ma formation par un apprentissage autodidacte, 
+      ce qui permet de rester à la pointe des avancés technologiques en matière de développement logiciel.  
+    </p>
+  </div>
+
+  <div class="max-w-3xl space-y-6 mb-6">
+    <h2 class="text-2xl font-bold">Les technologies que j'utilise</h2>
+
+  <!-- Grille des logos -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center">
+      
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/react.svg' %}" alt="React" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">React</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/angular.svg' %}" alt="Angular" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Angular</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/tailwind.svg' %}" alt="Tailwind CSS" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Tailwind</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/bootstrap.svg' %}" alt="Bootstrap" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Bootstrap</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/flutter.svg' %}" alt="Flutter" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Flutter</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/django.svg' %}" alt="Django" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Django</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/PostgreSQL.svg' %}" alt="PostgreSQL" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">PostgreSQL</span>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <img src="{% static 'img/firebase.svg' %}" alt="Firebase" class="w-16 h-16">
+        <span class="mt-2 text-sm font-semibold">Firebase</span>
+      </div>
+
+    </div>
+  </div>
+
+
+</section>
+{% endblock %}
+
